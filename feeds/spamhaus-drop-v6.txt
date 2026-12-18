@@ -1,10 +1,10 @@
 # Spamhaus DROP (Don't Route Or Peer) - IPv6
 # (c) 2026 The Spamhaus Project SLU
-# Spamhaus list timestamp: 2026-12-15 19:56:44 UTC
+# Spamhaus list timestamp: 2026-12-17 11:26:44 UTC
 # Source: https://www.spamhaus.org/drop/drop_v6.json
 # Terms: https://www.spamhaus.org/drop/terms/
 # Converted to plain text by Defendix for WatchGuard custom dynamic aliases.
-# Entries: 90
+# Entries: 91
 2001:43f8:a21::/48
 2001:678:11b8::/48
 2001:678:254::/48
@@ -71,6 +71,7 @@
 2a0d:e7c7:ffff::/48
 2a0e:b107:1a10::/44
 2a0f:1580::/32
+2a0f:8a40::/29
 2a10:2f01:215::/48
 2a10:9700::/29
 2a11:2081::/32
