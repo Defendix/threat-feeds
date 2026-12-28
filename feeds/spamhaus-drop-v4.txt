@@ -1,10 +1,10 @@
 # Spamhaus DROP (Don't Route Or Peer) - IPv4
 # (c) 2026 The Spamhaus Project SLU
-# Spamhaus list timestamp: 2026-12-22 15:26:44 UTC
+# Spamhaus list timestamp: 2026-12-27 13:26:44 UTC
 # Source: https://www.spamhaus.org/drop/drop_v4.json
 # Terms: https://www.spamhaus.org/drop/terms/
 # Converted to plain text by Defendix for WatchGuard custom dynamic aliases.
-# Entries: 1767
+# Entries: 1766
 1.10.16.0/20
 1.19.0.0/16
 1.32.128.0/18
@@ -1764,7 +1764,6 @@
 95.129.80.0/21
 95.155.168.0/22
 95.155.174.0/23
-95.164.131.0/24
 95.164.162.0/24
 95.169.180.0/24
 95.85.244.0/24
